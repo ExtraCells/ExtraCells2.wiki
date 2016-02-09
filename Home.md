@@ -43,9 +43,9 @@
 * Wireless Universal Terminal
 * ME Portable Fluid Storage
 
-### Components
-* 256k, 1024k, 4096k, 16384k Storage Component
-* 1k, 4k, 16k, 64k, 256k, 1024k, 4096k, 16384k Fluid Storage Component
-* Advanced Storage Housing
-* Fluid Storage Housing
-* ME Fluid Pattern
+### [Components](https://github.com/ExtraCells/ExtraCells2/wiki/Components)
+* [256k, 1024k, 4096k, 16384k Storage Component](https://github.com/ExtraCells/ExtraCells2/wiki/Components#storage-components)
+* [1k, 4k, 16k, 64k, 256k, 1024k, 4096k, 16384k Fluid Storage Component](https://github.com/ExtraCells/ExtraCells2/wiki/Components#fluid-storage-components)
+* [Advanced Storage Housing](https://github.com/ExtraCells/ExtraCells2/wiki/Components#advanced-storage-housing)
+* [Fluid Storage Housing](https://github.com/ExtraCells/ExtraCells2/wiki/Components#fluid-storage-housing)
+* [ME Fluid Pattern](https://github.com/ExtraCells/ExtraCells2/wiki/Components#me-fluid-pattern)
