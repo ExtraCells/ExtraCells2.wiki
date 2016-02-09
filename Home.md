@@ -1,9 +1,9 @@
 ## ExtraCells2 Wiki
 
-### Blocks
-* Certus Quartz Tank
-* Fluid Vibration Chamber
-* Walrus ;)
+### [Blocks](https://github.com/ExtraCells/ExtraCells2/wiki/Blocks)
+* [Certus Quartz Tank](https://github.com/ExtraCells/ExtraCells2/wiki/Blocks#certus-quartz-tank)
+* [Fluid Vibration Chamber](https://github.com/ExtraCells/ExtraCells2/wiki/Blocks#fluid-vibration-chamber)
+* [Walrus](https://github.com/ExtraCells/ExtraCells2/wiki/Blocks#walrus) :)
 
 ### Network
 * ME Fluid Terminal
