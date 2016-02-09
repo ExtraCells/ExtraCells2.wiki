@@ -5,7 +5,7 @@
 * [Fluid Vibration Chamber](https://github.com/ExtraCells/ExtraCells2/wiki/Blocks#fluid-vibration-chamber)
 * [Walrus](https://github.com/ExtraCells/ExtraCells2/wiki/Blocks#walrus) :)
 
-### Network
+### [Network](https://github.com/ExtraCells/ExtraCells2/wiki/Network)
 * [ME Fluid Terminal](https://github.com/ExtraCells/ExtraCells2/wiki/Network#me-fluid-terminal)
 * [ME Fluid Interface](https://github.com/ExtraCells/ExtraCells2/wiki/Network#me-fluid-interface)
 * [ME Fluid Export Bus](https://github.com/ExtraCells/ExtraCells2/wiki/Network#me-fluid-export-bus)
