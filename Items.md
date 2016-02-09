@@ -1,5 +1,5 @@
 ### Wireless Fluid Terminal
-Like a [Wireless Terminal](http://ae-mod.info/Wireless-Terminal/) it allows you to access your ME network from a distance. Use a bucket or portable tank to add and remove fluids.
+Like a [Wireless Terminal](http://ae-mod.info/Wireless-Terminal/) it allows you to access your ME network from a distance. Use a bucket or portable tank to add and remove fluids. It does not allow access to regular items.
 
 ### Wireless Universal Terminal
 See [Wireless Terminal](http://ae-mod.info/Wireless-Terminal/).
