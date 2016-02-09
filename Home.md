@@ -38,15 +38,14 @@
 * [ME 16384k Fluid Storage](https://github.com/ExtraCells/ExtraCells2/wiki/Storage-Cells#fluid-storage-cells)
 * [ME Block Container](https://github.com/ExtraCells/ExtraCells2/wiki/Storage-Cells#me-block-container)
 
-### Items
-* Wireless Fluid Terminal
-* Wireless Universal Terminal
-* ME Portable Fluid Storage
-* ME Fluid Pattern
+### [Items](https://github.com/ExtraCells/ExtraCells2/wiki/Items)
+* [Wireless Fluid Terminal](https://github.com/ExtraCells/ExtraCells2/wiki/Items#wireless-fluid-terminal)
+* [Wireless Universal Terminal](https://github.com/ExtraCells/ExtraCells2/wiki/Items#wireless-universal-terminal)
+* [ME Portable Fluid Storage](https://github.com/ExtraCells/ExtraCells2/wiki/Items#me-portable-fluid-storage)
+* [ME Fluid Pattern](https://github.com/ExtraCells/ExtraCells2/wiki/Items#me-fluid-pattern)
 
 ### [Components](https://github.com/ExtraCells/ExtraCells2/wiki/Components)
 * [256k, 1024k, 4096k, 16384k Storage Component](https://github.com/ExtraCells/ExtraCells2/wiki/Components#storage-components)
 * [1k, 4k, 16k, 64k, 256k, 1024k, 4096k, 16384k Fluid Storage Component](https://github.com/ExtraCells/ExtraCells2/wiki/Components#fluid-storage-components)
 * [Advanced Storage Housing](https://github.com/ExtraCells/ExtraCells2/wiki/Components#advanced-storage-housing)
 * [Fluid Storage Housing](https://github.com/ExtraCells/ExtraCells2/wiki/Components#fluid-storage-housing)
-* [ME Fluid Pattern](https://github.com/ExtraCells/ExtraCells2/wiki/Components#me-fluid-pattern)
