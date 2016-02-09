@@ -2,37 +2,37 @@
 Much like an [ME Terminal](http://ae-mod.info/ME-Terminal/), this allows you to view fluids stored on the network. Requires a bucket or something similar (Portable Tank) to add and remove fluids.
 
 ### ME Fluid Interface
-See [ME Interface](http://ae-mod.info/ME-Interface/).
+Behaves like an [ME Interface](http://ae-mod.info/ME-Interface/) but for fluids, interacting with tanks, fluiducts and similar. Filter fluids using a bucket or [Fluid Pattern].
 
 ### ME Fluid Export Bus
-See [ME Export Bus](http://ae-mod.info/ME-Export-Bus/).
+See [ME Export Bus](http://ae-mod.info/ME-Export-Bus/). Filter fluids using a bucket or Fluid Pattern if there is no way to obtain that fluid's bucket.
 
 ### ME Fluid Import Bus
-See [ME Import Bus](http://ae-mod.info/ME-Export-Bus/)
+See [ME Import Bus](http://ae-mod.info/ME-Export-Bus/). Filter fluids using a bucket or Fluid Pattern if there is no way to obtain that fluid's bucket.
 
 ### ME Fluid Storage Bus
-See [ME Storage Bus](http://ae-mod.info/ME-Storage-Bus/)
+See [ME Storage Bus](http://ae-mod.info/ME-Storage-Bus/). Filter fluids using a bucket or Fluid Pattern if there is no way to obtain that fluid's bucket.
 
 ### ME Fluid Storage Monitor
-See [ME Storage Monitor](http://ae-mod.info/ME-Storage-Monitor/).
+See [ME Storage Monitor](http://ae-mod.info/ME-Storage-Monitor/). Configure using a bucket or Fluid Pattern if there is no way to obtain that fluid's bucket.
 
 ### ME Fluid Level Emitter
-See [ME Level Emitter](http://ae-mod.info/ME-Level-Emitter/)
+See [ME Level Emitter](http://ae-mod.info/ME-Level-Emitter/). Configure using a bucket or Fluid Pattern if there is no way to obtain that fluid's bucket.
 
 ### ME Fluid Annihilation Plane
-See [ME Annihilation Plane](http://ae-mod.info/ME-Annihilation-Plane/)
+See [ME Annihilation Plane](http://ae-mod.info/ME-Annihilation-Plane/).
 
 ### ME Fluid Formation Plane
-See [ME Formation Plane](http://ae-mod.info/ME-Formation-Plane/)
+See [ME Formation Plane](http://ae-mod.info/ME-Formation-Plane/).
 
 ### ME Drive (Blast Resistant)
-See [ME Drive](http://ae-mod.info/ME-Drive/)
+Behaves like an [ME Drive](http://ae-mod.info/ME-Drive/) but only holds up to 3 [Storage Cells](https://github.com/ExtraCells/ExtraCells2/wiki/Storage-Cells). It can sustain practically any blast.
 
 ### ME Drive Fixture
 Behaves like an [ME Drive](http://ae-mod.info/ME-Drive/) but in the panel form. It can hold 6 [Storage Cells](https://github.com/ExtraCells/ExtraCells2/wiki/Storage-Cells).
 
 ### ME Energy Cell Fixture
-Behaves like an [ME Energy Cell](http://ae-mod.info/ME-Energy-Cell/) but in the panel form. It can store ?RF.
+Behaves like an [ME Energy Cell](http://ae-mod.info/ME-Energy-Cell/) but in the panel form. It can store ? RF.
 
 ### ME Fluid Assembler
 AE2 cannot autocraft using fluids on the network added by Extra Cells 2. The Fluid Assembler behaves like a [Molecular Assembler](http://ae-mod.info/Molecular-Assembler/), allowing crafting with fluids using those in Fluid Storage Cells. Like the Molecular Assembler, it requires a [Crafting CPU](http://ae-mod.info/Crafting-CPU/). It can hold 9 patterns, without the aid of an ME Interface. It currently cannot be upgraded.
