@@ -11,8 +11,3 @@ Used to create [Storage Cells](https://github.com/ExtraCells/ExtraCells2/wiki/St
 
 ### Fluid Storage Housing
 Used to create [Fluid Storage Cells](https://github.com/ExtraCells/ExtraCells2/wiki/Storage-Cells#fluid-storage-cells).
-
-### ME Fluid Pattern
-Used in the ME Fluid Auto Filler when the bucket you need is not obtainable (eg. There is no recipe for Fluid Yellorium Bucket). Configure it in a Fluid Terminal like you would fill a bucket). Does not store fluids.
-
-Work In Progress.
