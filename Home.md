@@ -42,6 +42,7 @@
 * Wireless Fluid Terminal
 * Wireless Universal Terminal
 * ME Portable Fluid Storage
+* ME Fluid Pattern
 
 ### [Components](https://github.com/ExtraCells/ExtraCells2/wiki/Components)
 * [256k, 1024k, 4096k, 16384k Storage Component](https://github.com/ExtraCells/ExtraCells2/wiki/Components#storage-components)
