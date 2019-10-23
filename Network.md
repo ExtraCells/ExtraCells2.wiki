@@ -57,6 +57,6 @@ Usage with pure oredict matches (no @ and ~) will result in querying the oredict
 Using @ and ~ will result in the filter being evaluated for every item in AE until it finds a match. May be more performance intensive.
 
 **Examples**
-@minecraft & ore* (All vanilla ores)
-@mine* | @thermal* (All blocks from mods with namespaces that starts with mine or thermal)
-oreGold | oreIron (Gold and iron ore only)
+@minecraft & ore* (All vanilla ores);
+@mine* | @thermal* (All blocks from mods with namespaces that starts with mine or thermal);
+oreGold | oreIron (Gold and iron ore only);
