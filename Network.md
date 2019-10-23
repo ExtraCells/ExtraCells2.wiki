@@ -45,8 +45,18 @@ See [ME Conversion Monitor](http://ae-mod.info/ME-Conversion-Monitor/).
 ### ME Ore Dictionary Export Bus
 Like an [ME Export Bus](http://ae-mod.info/ME-Export-Bus/), it exports items from the network, however instead of filtering by item, it filters with the ore dictionary. To know what to type, you can view which dictionary items are in by press F3+H together and then hovering over items. Note that not all items are listed in the ore dictionary, and so cannot be exported in this way.
 
-**Example:** _logWood_ will export all vanilla logs, and modded logs should they choose to add their logs to the _logWood_ list (most do). Can you guess what _plankWood_ would export? :)
+Pattern Syntax: [!][@~]<pattern>
+Filter syntax: <pattern> [&|] <pattern2> [&|] ...
+Parentheses NOT supported.
+@ prefix for resource namespace matching (i.e. @minecraft @AppliedEnergistics)
+~ prefix for resource path matching
+! for negation (use before @ and ~ if applicable)
+* can be used in any position, although usage of * that isn't beginning or end may result in performance hits due to usage of regex matching.
 
-Asterisk (*) means "wildcard", matching everything in it's place.
+Usage with pure oredict matches (no @ and ~) will result in querying the oredict once and building a whitelist that is saved and the filter is only evaluated once.
+Using @ and ~ will result in the filter being evaluated for every item in AE until it finds a match. May be more performance intensive.
 
-**Example:** _ore*_ will export all ores whose dictionary begins with ore.
+**Examples**
+@minecraft & ore* (All vanilla ores)
+@mine* | @thermal* (All blocks from mods with namespaces that starts with mine or thermal)
+oreGold | oreIron (Gold and iron ore only)
