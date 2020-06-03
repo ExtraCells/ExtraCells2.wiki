@@ -8,6 +8,6 @@ See [Wireless Terminal](http://ae-mod.info/Wireless-Terminal/).
 Like a [Portable Cell](http://ae-mod.info/Portable-Cell/) it allows you to carry around fluids in a compact form. It requires charge, and can hold up to 3 types of fluids and 512 bytes.
 
 ### ME Fluid Pattern
-Used in the ME Fluid Auto Filler when the bucket you need is not obtainable (eg. There is no recipe for Fluid Yellorium Bucket). Configure it in a Fluid Terminal like you would fill a bucket). Does not store fluids.
+Used in the ME Fluid Auto Filler when the bucket you need is not obtainable (eg. There is no recipe for Fluid Yellorium Bucket). Configure it in a Fluid Terminal like you would fill a bucket. Does not store fluids.
 
 Work In Progress.
