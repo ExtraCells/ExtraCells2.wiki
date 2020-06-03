@@ -45,18 +45,19 @@ See [ME Conversion Monitor](http://ae-mod.info/ME-Conversion-Monitor/).
 ### ME Ore Dictionary Export Bus
 Like an [ME Export Bus](http://ae-mod.info/ME-Export-Bus/), it exports items from the network, however instead of filtering by item, it filters with the ore dictionary. To know what to type, you can view which dictionary items are in by press F3+H together and then hovering over items. Note that not all items are listed in the ore dictionary, and so cannot be exported in this way.
 
-Pattern Syntax: [!][@~]<pattern>
-Filter syntax: <pattern> [&|] <pattern2> [&|] ...
-Parentheses NOT supported.
-@ prefix for resource namespace matching (i.e. @minecraft @AppliedEnergistics)
-~ prefix for resource path matching
-! for negation (use before @ and ~ if applicable)
-* can be used in any position, although usage of * that isn't beginning or end may result in performance hits due to usage of regex matching.
+- Pattern Syntax: `[!][@~]<pattern>`
+- Filter syntax: `<pattern> [&|] <pattern2> [&|] ...`
+- Parentheses NOT supported.
+- `@` prefix for resource namespace matching (e.g. `@minecraft` `@AppliedEnergistics`)
+- `~` prefix for resource path matching
+- `!` for negation (use before `@` and `~` if applicable)
+- `*` can be used in any position, although usage of `*` that isn't beginning or end may result in performance hits due to usage of regex matching.
 
-Usage with pure oredict matches (no @ and ~) will result in querying the oredict once and building a whitelist that is saved and the filter is only evaluated once.
-Using @ and ~ will result in the filter being evaluated for every item in AE until it finds a match. May be more performance intensive.
+Usage with pure oredict matches (no `@` and `~`) will result in querying the oredict once and building a whitelist that is saved and the filter is only evaluated once.
+
+Using `@` and `~` will result in the filter being evaluated for every item in AE until it finds a match. May be more performance intensive.
 
 **Examples**
-@minecraft & ore* (All vanilla ores);
-@mine* | @thermal* (All blocks from mods with namespaces that starts with mine or thermal);
-oreGold | oreIron (Gold and iron ore only);
+- `@minecraft & ore*` (All vanilla ores);
+- `@mine* | @thermal*` (All blocks from mods with namespaces that starts with mine or thermal);
+- `oreGold | oreIron` (Gold and iron ore only);
