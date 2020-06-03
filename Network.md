@@ -2,7 +2,7 @@
 Much like an [ME Terminal](http://ae-mod.info/ME-Terminal/), this allows you to view fluids stored on the network. Requires a bucket or something similar (Portable Tank) to add and remove fluids.
 
 ### ME Fluid Interface
-Behaves like an [ME Interface](http://ae-mod.info/ME-Interface/) but for fluids, interacting with tanks, fluiducts and similar. Filter fluids using a bucket or [Fluid Pattern].
+Behaves like an [ME Interface](http://ae-mod.info/ME-Interface/) but for fluids, interacting with tanks, fluiducts and similar. Filter fluids using a bucket or [Fluid Pattern](https://github.com/ExtraCells/ExtraCells2/wiki/Items#me-fluid-pattern).
 
 ### ME Fluid Export Bus
 See [ME Export Bus](http://ae-mod.info/ME-Export-Bus/). Filter fluids using a bucket or Fluid Pattern if there is no way to obtain that fluid's bucket.
